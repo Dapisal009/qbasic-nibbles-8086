@@ -39,3 +39,8 @@
 * **Estructura de datos (`snake_buf`):** Buffer circular de 512 palabras (`DW`) gestionado mediante los punteros `head_idx` y `tail_idx` con enmascaramiento binario (`AND BX, 1022`), evitando desplazar arreglos en memoria en cada fotograma.
 * **Mapeo directo a memoria de video CGA (`0B800h`):** Replica la técnica del *QBasic Nibbles* original escribiendo caracteres de bloque (`DBh` y `FEh`) y atributos de color directamente en `0B800h`, evitando el error de hardware emulado `unsupported video mode: 4h` de `emu8086` y garantizando respuesta instantánea.
 * **Lectura de teclado sin latencia:** Drenado completo del buffer de teclado de BIOS (`INT 16h`, funciones `01h` y `00h`) antes de cada paso de movimiento, bloqueando giros de $180^\circ$ sobre sí misma.
+
+## Video de Demostración
+* **YouTube:** https://youtu.be/pjSjalSeqP8
+
+  
